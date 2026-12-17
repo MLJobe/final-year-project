@@ -1,0 +1,6 @@
+node_modules/
+ml-jobe-backend-main/node_modules/
+ml-jobe-main/node_modules/
+.env
+.env.*
+!.env.example
